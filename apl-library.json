@@ -1,0 +1,20 @@
+{
+  "name": "selective_deps",
+  "package": "selective-deps",
+  "version": "1.0.0",
+  "title": "مكتبة selective_deps للغة APL",
+  "description": "مكتبة selective_deps للغة APL. كلمات عربية للغة APL تلف حزمة selective_deps.",
+  "entry": "selective_deps_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "selective-deps"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "selective_deps"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-selective_deps"
+}
