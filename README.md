@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة selective_deps للغة APL
 
 مكتبة selective_deps للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `selective_deps`.
